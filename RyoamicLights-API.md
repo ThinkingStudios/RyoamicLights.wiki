@@ -1,9 +1,3 @@
-# RyoamicLights API
-
-You added a new entity that could emit light? You want that it dynamically emits light?
-
-Then try the API of this mod!
-
 ## Quick note
 
 Every time an entity is referenced it means either an entity or a block entity.
