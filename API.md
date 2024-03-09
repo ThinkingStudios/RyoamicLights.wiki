@@ -6,7 +6,8 @@ Block entity dynamic lighting is non-recommended if avoidable with block states.
 
 If your entity re-implements tick without calling the super method the dynamic light handler will not work.
 
-## Entrypoint (Only Fabric)
+## Entrypoint 
+### Fabric side
 
 Any API calls should be done in the custom entrypoint.
 
@@ -22,9 +23,14 @@ add in your `fabric.mod.json` this:
 
 Once done, you can call the methods presented in the rest of this document in the method `onInitializeDynamicLights`.
 
-## Event (Only Forge/NeoForge)
+### Forge/NeoForge side
 
-WIP
+```java
+@SubscribeEvent
+public void onInitializeDynamicLights(DynamicLightsInitializerEvent event) {
+   ...
+}
+```
 
 ## Dynamic light handlers
 
