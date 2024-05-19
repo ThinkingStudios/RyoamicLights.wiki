@@ -7,6 +7,10 @@ Block entity dynamic lighting is non-recommended if avoidable with block states.
 If your entity re-implements tick without calling the super method the dynamic light handler will not work.
 
 ## Entrypoint 
+> [!WARNING]
+> Entrypoint is expected to be removed in `0.2.7+mc1.20.6`/`0.2.7+mc1.20.4`/`0.2.4+mc1.20.1`/`0.2.4+mc1.19.2`/`0.2.4+mc1.18.2`/`0.2.5+mc1.16.5`!
+> 
+> However, compatibility with LDL's Entrypoint will be maintained.
 
 Any API calls should be done in the custom entrypoint.
 
